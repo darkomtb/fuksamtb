@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Duxa Pansexualac Femboy vs Kona Operator 2012</title>
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0a0015, #1a0033);
+      color: #e0d0ff;
+      min-height: 100vh;
+      padding: 30px 15px;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 50px;
+      font-size: 2.8rem;
+      text-shadow: 0 0 20px #6600ff;
+      letter-spacing: 1px;
+    }
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+      gap: 40px;
+    }
+    .bike-card {
+      background: rgba(15, 10, 35, 0.9);
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid #440088;
+      transition: all 0.45s ease;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.8);
+      cursor: pointer;
+    }
+    .bike-card:hover {
+      transform: translateY(-12px);
+      border-color: #aa00ff;
+      box-shadow: 0 25px 70px rgba(170,0,255,0.3);
+    }
+    .bike-image {
+      height: 280px;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .bike-image::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(10,5,30,0.85) 30%, transparent);
+    }
+    .bike-title {
+      position: absolute;
+      bottom: 25px;
+      left: 30px;
+      font-size: 2.4rem;
+      font-weight: 900;
+      text-shadow: 4px 4px 12px #000;
+      color: #ffdd00;
+      z-index: 2;
+    }
+    .bike-content {
+      padding: 30px;
+    }
+    .spec-list {
+      list-style: none;
+      margin: 25px 0;
+    }
+    .spec-list li {
+      margin: 14px 0;
+      font-size: 1.1rem;
+    }
+    .spec-list strong {
+      color: #aa88ff;
+    }
+    .btn {
+      background: linear-gradient(90deg, #7700ff, #aa00ff);
+      color: white;
+      font-weight: bold;
+      padding: 14px 32px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s;
+      margin-top: 20px;
+      display: inline-block;
+    }
+    .btn:hover {
+      transform: scale(1.07);
+      box-shadow: 0 0 30px #aa00ff80;
+    }
+    footer {
+      text-align: center;
+      margin-top: 70px;
+      color: #777;
+      font-size: 0.95rem;
+    }
+
+    /* SPECIJALNO ZA DUXU – da slika bude CITAVA (bez crop-a) */
+    .duxa-image {
+      height: 280px;
+      position: relative;
+      overflow: hidden;
+    }
+    .duxa-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;   /* ← OVO JE KLJUČ: slika je 100% citava, bez ikakvog crop-a */
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Downhill Legende 2012 era<br>Duxa Pansexualac Femboy vs Kona Operator</h1>
+
+  <div class="container">
+
+    <!-- DUXA – NIJE BICIKLO! Pansexualac i Femboy (samo ovaj dio promijenjen) -->
+    <div class="bike-card" onclick="openDetail('duxa')">
+      <div class="duxa-image">
+        <img src="duxa.jpg" alt="Duxa Pansexualac Femboy">
+        <div class="bike-title">Duxa Pansexualac Femboy</div>
+      </div>
+      <div class="bike-content">
+        <ul class="spec-list">
+          <li><strong>Tip:</strong> Pansexualac & Femboy 🔥</li>
+          <li><strong>Odeća:</strong> Pink-Yellow-Blue hoodie + kaciga + backpack</li>
+          <li><strong>Godine:</strong> Legendarni cute vibe</li>
+          <li><strong>Stil:</strong> Pansexual energy + femboy pose + total cuteness</li>
+          <li><strong>Bonus:</strong> Nije biciklo – samo čisti pansexualac legend</li>
+        </ul>
+        <div class="btn">Izaberi Duxu →</div>
+      </div>
+    </div>
+
+    <!-- KONA OPERATOR 2012 – 100% ne dirano, ostaje bicikl -->
+    <div class="bike-card" onclick="openDetail('kona')">
+      <div class="bike-image" style="background-image: url('https://ep1.pinkbike.org/p4pb25252460/p4pb25252460.jpg');">
+        <div class="bike-title">Kona Operator 2012</div>
+      </div>
+      <div class="bike-content">
+        <ul class="spec-list">
+          <li><strong>Tip:</strong> Pure Downhill race</li>
+          <li><strong>Godina:</strong> 2012</li>
+          <li><strong>Ram:</strong> Kona DH 7005 Aluminum</li>
+          <li><strong>Travel:</strong> 200 mm napred + 200 mm nazad</li>
+          <li><strong>Viljuška:</strong> RockShox Boxxer Race / WC</li>
+          <li><strong>Amortizer:</strong> Fox VAN RC ili DHX</li>
+          <li><strong>Točkovi:</strong> 26"</li>
+          <li><strong>Ugao glave:</strong> ~64°</li>
+          <li><strong>Chainstay:</strong> ~16.8–17.5"</li>
+        </ul>
+        <div class="btn">Izaberi Konu 2012 →</div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>Dark theme • Duxa nije biciklo • Banja Luka 2026</footer>
+
+  <script>
+    function openDetail(bike) {
+      let title, image, specs, desc;
+
+      if (bike === 'kona') {
+        title = "Kona Operator 2012";
+        image = "https://ep1.pinkbike.org/p4pb25252460/p4pb25252460.jpg";
+        desc = "Klasična DH mašina iz 2012. – 200 mm travela, 26\" točkovi, agresivan 64° head angle, Boxxer viljuška i Fox amortizer. Legenda bike parkova i staza.";
+        specs = `
+          • Ram: Kona DH 7005 Aluminum<br>
+          • Prednji travel: 200 mm (RockShox Boxxer)<br>
+          • Stražnji travel: 200 mm<br>
+          • Točkovi: 26"<br>
+          • Kočnice: Avid ili Shimano mehaničke<br>
+          • Stil: Pure downhill race / bike park
+        `;
+      } else {
+        title = "Duxa Pansexualac Femboy";
+        image = "duxa.jpg";
+        desc = "Nije biciklo! Duxa je pansexualac i femboy – cute hoodie, kaciga, pan vibe i totalna legenda. Savršen za sve i svakoga 🔥";
+        specs = `
+          • Tip: Pansexualac & Femboy<br>
+          • Odeća: Pink-Yellow-Blue hoodie + black pants<br>
+          • Kaciga: Crna sa osmehom<br>
+          • Stil: Pansexual energy + femboy pose + cuteness overload<br>
+          • Bonus: 100% originalna slika (citava, bez crop-a)
+        `;
+      }
+
+      const detailPage = `
+        <!DOCTYPE html>
+        <html lang="sr">
+        <head>
+          <meta charset="UTF-8">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>${title} – Detail</title>
+          <style>
+            body { margin:0; font-family: Arial, sans-serif; background: #0a0015; color: #e0d0ff; min-height: 100vh; background: linear-gradient(to bottom, #0f001f, #1a0033); }
+            .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+            h1 { text-align: center; font-size: 3.2rem; margin-bottom: 20px; text-shadow: 0 0 25px #9900ff; color: #ffdd88; }
+            .hero-img { width: 100%; max-height: 500px; object-fit: contain; border-radius: 16px; border: 2px solid #6600cc; box-shadow: 0 20px 60px rgba(100,0,200,0.4); margin-bottom: 40px; }
+            .desc { font-size: 1.25rem; line-height: 1.7; margin-bottom: 35px; background: rgba(30,20,60,0.5); padding: 25px; border-radius: 12px; border: 1px solid #553399; }
+            .specs { background: rgba(20,15,50,0.7); padding: 30px; border-radius: 12px; border: 1px solid #7733dd; }
+            .specs h2 { color: #bb99ff; margin-bottom: 20px; }
+            .specs ul { list-style: none; font-size: 1.15rem; }
+            .specs li { margin: 14px 0; padding-left: 25px; position: relative; }
+            .specs li::before { content: "➤"; color: #aa77ff; position: absolute; left: 0; }
+            footer { text-align: center; padding: 40px 0; color: #666; font-size: 0.9rem; }
+          </style>
+        </head>
+        <body>
+          <div class="container">
+            <h1>${title}</h1>
+            <img src="${image}" alt="${title}" class="hero-img">
+            <div class="desc">${desc}</div>
+            <div class="specs">
+              <h2>Glavne specifikacije</h2>
+              <ul>${specs}</ul>
+            </div>
+          </div>
+          <footer>Dark theme • Duxa nije biciklo • 2026</footer>
+        </body>
+        </html>
+      `;
+
+      const detailWindow = window.open("", "_blank");
+      detailWindow.document.write(detailPage);
+      detailWindow.document.close();
+    }
+  </script>
+
+</body>
+</html>
